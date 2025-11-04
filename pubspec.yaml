@@ -30,6 +30,13 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  supabase_flutter: ^2.5.0
+  fl_chart: ^0.65.0
+  geolocator: ^10.1.0
+  intl: ^0.18.0
+  workmanager: ^0.6.0
+  shared_preferences: ^2.3.2
+  http: ^1.1.0
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
